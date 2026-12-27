@@ -48,8 +48,8 @@ export function ConsultPage() {
     value: values[key],
     error: errors[key],
     onChange: (value: string) => {
-      setValues({ ...values, [key]: value });
-      setErrors({ ...errors, [key]: undefined });
+      setValues((now) => ({ ...now, [key]: value }));
+      setErrors((now) => ({ ...now, [key]: undefined }));
     },
   });
   const go = (to: number) => {

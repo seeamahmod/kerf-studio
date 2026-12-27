@@ -40,8 +40,8 @@ export const chapters: Chapter[] = [
   {
     id: "builder",
     title: "Compare builders properly",
-    text: ["Three prices for the same drawings can differ by a third. Usually the cheap one has left something out. Compare the lists, not the totals, and look at the allowances for tiles, joinery and excavation.", "Check that the builder is registered, see the Home Warranty certificate, and read the contract with somebody who has read one before."],
-    list: { title: "Before you sign", items: ["Registration checked online", "Home Warranty certificate for your address", "Start date, end date and what happens after it", "A list of everything that is only an allowance"] },
+    text: ["Three prices for the same drawings can differ by a third. Usually the cheap one has left something out. Compare the lists, not the totals, and look at the allowances for tiles, joinery and excavation.", "Check that the builder is registered, see the Home Warranty Notice of Cover, and read the contract with somebody who has read one before."],
+    list: { title: "Before you sign", items: ["Registration checked online", "Home Warranty Notice of Cover for your address", "Start date, end date and what happens after it", "A list of everything that is only an allowance"] },
   },
   {
     id: "dust",

@@ -17,8 +17,8 @@ export const faqGroups: { title: string; items: Question[] }[] = [
       homeFaq[3],
       { q: "What happens if the tenders come in too high?", a: "We sit down with the cheapest suitable builder and cut the job, not the standard. A simpler roof or one bathroom less saves real money. Cheaper taps do not. A first round of changes after tender is part of our fee." },
       { q: "Is GST included in your prices?", a: "Yes. Build costs and fees on this site include GST. The build costs do not include our fee, other consultants or furniture." },
-      { q: "When do I pay the builder?", a: "In stages, as parts of the building are finished. We check each claim against the work on site before you pay it. Deposits and stage payments are limited by law, and those rules were updated in late 2026, so read the current consumer guide before you sign." },
-      { q: "What insurance should the builder have?", a: "For domestic work over A$20,000 the builder needs Home Warranty cover, the state scheme that replaced domestic building insurance on 1 July 2026. Ask for the certificate before you pay a deposit." },
+      { q: "When do I pay the builder?", a: "In stages, as parts of the building are finished. We check each claim against the work on site before you pay it. Deposits and stage payments are limited by law, and a reform of those rules was due by December 2026, so read what Consumer Affairs Victoria says now before you sign." },
+      { q: "What insurance should the builder have?", a: "For domestic work over A$20,000 the builder needs Home Warranty cover, the state scheme that replaced domestic building insurance on 1 July 2026. Ask for the Notice of Cover before you pay a deposit." },
     ],
   },
   {

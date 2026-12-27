@@ -20,7 +20,7 @@ export const articles: Article[] = [
       { title: "What it does", text: ["A Heritage Overlay is part of the council's planning scheme. It covers single houses or whole streets. Inside it, you usually need a planning permit to demolish something, to build, and to change the outside. In some places paint colours or trees are covered as well.", "It normally says nothing about your kitchen. Interior controls exist, but only for a small number of places, and the schedule to the overlay lists them."] },
       { title: "The grading matters", text: ["Councils grade buildings, often as individually significant, contributory or not contributory. A contributory house adds to the street without being special on its own. That usually means: keep the front, be sensible at the back.", "Look up your grading before you fall in love with a drawing."] },
       { title: "What gets approved", text: ["Work that the street cannot see, or can only see if it tries. New parts that look new, sit lower than the old roof and do not copy its details badly. Repairs that use the same material.", "What gets refused is mostly the opposite: a big box above the ridge, a missing chimney, a front fence from another century."] },
-      { title: "Small works", text: ["Councils publish exemptions for minor changes, and the list is longer than people expect. They also change. In the City of Yarra the list of exemptions was revised as recently as November 2025. Read the current version for your own council, or ring them. They pick up."] },
+      { title: "Small works", text: ["Councils publish exemptions for minor changes, and the list is longer than people expect. They also change: late in 2025 the City of Yarra drafted a wider one. Read the version in force for your own council, or ring them. They pick up."] },
     ],
   },
   {
@@ -60,7 +60,7 @@ export const articles: Article[] = [
       { title: "Three, not six", text: ["A serious price takes a builder two or three weeks of evenings. If they hear that five others are doing the same, the good ones politely decline. We ask three, and we tell them so."] },
       { title: "Read what is missing", text: ["Put the prices side by side, line by line. The lowest total often has a small allowance for tiles, or no painting, or a note on page nine about rock. Fill the gaps with the same numbers for everybody and look again. The order often changes."] },
       { title: "Go and look", text: ["Visit a job in the middle, not at the end. Is it swept? Is timber off the ground? Do people say hello? A tidy site is not decoration. It is how someone thinks."] },
-      { title: "The paperwork", text: ["Check the registration with the Building and Plumbing Commission, which took over from the Victorian Building Authority. Since 1 July 2026 domestic work above A$20,000 needs Home Warranty cover, so ask for the certificate with your address on it.", "The law on domestic building contracts was updated in 2026 as well. Use a current contract form, not one a cousin saved in 2019."] },
+      { title: "The paperwork", text: ["Check the registration with the Building and Plumbing Commission, which took over from the Victorian Building Authority. Since 1 July 2026 domestic work above A$20,000 needs Home Warranty cover, so ask for the Notice of Cover with your address on it.", "The law on domestic building contracts has been reformed as well, with changes due by December 2026. Use a current contract form, not one a cousin saved in 2019."] },
     ],
   },
   {

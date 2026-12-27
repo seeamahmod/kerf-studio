@@ -251,7 +251,7 @@ export const projects: Project[] = [
       { when: "February 2023", what: "Structure check in the roof" },
       { when: "September 2023", what: "Permits" },
       { when: "November 2023", what: "Roof off, tarp on" },
-      { when: "August 2024", what: "Finished before the baby could crawl" },
+      { when: "August 2024", what: "Finished before the baby could walk" },
     ],
     lesson: "It rained on the open roof twice. The builder's tarp held, but the plaster in one front room had to be redone. We now price a full scaffold roof as an option.",
     gallery: [
