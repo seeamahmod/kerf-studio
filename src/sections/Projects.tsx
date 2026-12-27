@@ -14,7 +14,7 @@ export function Projects() {
   const rail = useRef<HTMLUListElement>(null);
   const controls = useRail(rail, projects.length);
   return (
-    <section data-section="04" className="@container pb-18 md:pb-24 lg:pt-20 lg:pb-30">
+    <section data-section="04" className="@container pt-10 pb-18 md:pt-16 md:pb-24 lg:pt-20 lg:pb-30">
       <div className="wrap">
         <SectionHead label="Recent projects" title="Melbourne homes we renovated and built">
           <RailControls {...controls} visible={1} count={projects.length} what="Project" />
