@@ -25,7 +25,7 @@ export const Story = () => (
       </div>
       <div className="flex flex-col gap-8 lg:gap-10">
         <Eyebrow tone="moss">Client story</Eyebrow>
-        <h2 className="font-display text-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] leading-[1.2] font-medium tracking-[-0.03em]">
+        <h2 className="max-w-[700px] font-display text-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] leading-[1.2] font-medium tracking-[-0.03em]">
           “Kerf kept every bit of our 1891 terrace we loved, and gave us a kitchen where the whole family actually sits together.”
         </h2>
         <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-6 border-t border-white/16 pt-7">

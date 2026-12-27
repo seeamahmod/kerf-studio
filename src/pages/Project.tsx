@@ -37,7 +37,7 @@ export function ProjectPage() {
         <div className="wrap grid gap-10 lg:grid-cols-[minmax(0,424fr)_minmax(0,816fr)] lg:gap-20">
           <div className="flex flex-col gap-6 self-start lg:sticky lg:top-30">
             <Eyebrow tone="white">Plan and sun</Eyebrow>
-            <h2 className="t-h3">One day of light in the {p.name}</h2>
+            <h2 className="t-h3">One day of light at {p.name}</h2>
             <p className="text-stone">{p.planNote}</p>
             <p className="text-stone">Scroll, or move the slider, to follow the sun from morning to afternoon. Times are sun time, when noon is the moment the sun stands due north.</p>
           </div>
@@ -83,7 +83,7 @@ export function ProjectPage() {
             More about {service.name.toLowerCase()}
           </Link>
         </div>
-        <ConceptNote className="lg:col-span-2">Concept content: the {p.name}, its owners, costs and dates are invented, and the photos show other buildings. The sun in the plan is calculated for Melbourne.</ConceptNote>
+        <ConceptNote className="lg:col-span-2">Concept content: {p.name}, its owners, costs and dates are invented, and the photos show other buildings. The sun in the plan is calculated for Melbourne.</ConceptNote>
       </section>
       <Link to={projectPath(next)} className="group block border-t border-ink/12 transition-colors duration-500 hover:bg-sand">
         <div className="wrap flex items-center justify-between gap-6 py-8">

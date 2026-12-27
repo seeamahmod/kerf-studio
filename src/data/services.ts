@@ -197,7 +197,7 @@ export const services: Service[] = [
     permit: "Work inside is often permit free. Solar panels or new windows that can be seen from the street may need a permit in a Heritage Overlay.",
     fits: ["The plan is fine, the bills are not", "You want to stay through the work", "A bigger renovation is years away"],
     notFor: "If the house will be rebuilt within three years, save the money for that.",
-    projects: ["carlton-north-terrace", "flinders-coastal-house"],
+    projects: ["carlton-north-terrace", "brunswick-east-house"],
   },
 ];
 

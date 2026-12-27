@@ -33,15 +33,15 @@ export const StudioPage = () => (
         <h2 className="t-h2">Who you will meet</h2>
         <ul className="mt-10 flex flex-col gap-3 lg:mt-14">
           {team.map((p) => (
-            <li key={p.name} className="grid grid-cols-[72px_1fr] items-center gap-x-5 gap-y-4 rounded-card bg-white p-5 md:grid-cols-[104px_260px_1fr] md:gap-x-8 md:p-6">
-              <div className="relative size-18 overflow-hidden rounded-full md:size-26">
+            <li key={p.name} className="grid grid-cols-[72px_1fr] items-center gap-x-5 gap-y-4 rounded-card bg-white p-5 md:grid-cols-[104px_1fr] lg:grid-cols-[104px_260px_1fr] md:gap-x-8 md:p-6">
+              <div className="relative size-18 overflow-hidden rounded-full md:max-lg:row-span-2 md:max-lg:self-start md:size-26">
                 <Photo name={p.photo} alt={`Portrait of ${p.name}`} sizes="104px" />
               </div>
               <div>
                 <h3 className="t-h5">{p.name}</h3>
                 <p className="t-small mt-1 text-stone">{p.role}</p>
               </div>
-              <div className="col-span-2 md:col-span-1">
+              <div className="col-span-2 md:col-span-1 md:max-lg:col-start-2">
                 <p className="text-stone">{p.about}</p>
                 <p className="mt-2 font-medium">{p.ask}</p>
               </div>

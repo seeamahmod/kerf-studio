@@ -58,7 +58,7 @@ export function ServicePage() {
         </div>
       </section>
       <section className="wrap py-18 lg:py-30">
-        <h2 className="t-h3">Seen in these houses</h2>
+        <h2 className="t-h3">Related houses</h2>
         <ul className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-2">
           {s.projects.map((slug) => (
             <li key={slug}>
@@ -69,7 +69,7 @@ export function ServicePage() {
         <ConceptNote className="mt-10">Concept content: projects, prices and times are invented examples. GST is included in build costs, our fee is not.</ConceptNote>
       </section>
       <section className="wrap pb-18 lg:pb-30">
-        <h2 className="t-h3">Often planned together</h2>
+        <h2 className="t-h3">Other services</h2>
         <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {others.map((o, i) => (
             <li key={o.slug} className={`flex ${i === 2 ? "md:hidden lg:flex" : ""}`}>

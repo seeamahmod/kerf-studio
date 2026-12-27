@@ -4,7 +4,7 @@ import { ButtonLink, Checklist, Chip } from "./ui";
 export const BudgetCards = ({ heading: Heading = "h3" }: { heading?: "h2" | "h3" }) => (
   <ul data-stagger className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
     {budgetCards.map((c) => (
-      <li key={c.type} className={`flex flex-col gap-6 rounded-card px-6 py-8 md:px-8 md:py-9 ${c.top ? "on-dark bg-ink text-white" : "bg-sand"}`}>
+      <li key={c.type} className={`flex flex-col gap-6 rounded-card px-6 py-8 md:px-8 md:py-9 md:max-lg:last:col-span-2 ${c.top ? "on-dark bg-ink text-white" : "bg-sand"}`}>
         <div className="flex items-center justify-between gap-3">
           <Heading className="text-[18px] leading-[1.4] font-semibold">{c.name}</Heading>
           {c.top && <Chip tone="ochre">{c.top}</Chip>}

@@ -23,9 +23,9 @@ export const ProcessPage = () => (
       <p className="t-small mt-3 text-stone">Drawn to scale for a typical extension, about 20 months. Waiting for councils and builders comes on top.</p>
       <ol className="mt-16 flex flex-col gap-18 lg:mt-24 lg:gap-30">
         {steps.map((s, i) => (
-          <li key={s.title} id={`stage-${i + 1}`} className="grid gap-8 lg:grid-cols-12 lg:gap-6">
+          <li key={s.title} id={`stage-${i + 1}`} className="grid gap-8 md:grid-cols-[240px_1fr] lg:grid-cols-12 lg:gap-6">
             <div className="lg:col-span-4">
-              <WholePhoto name={s.photo} alt={s.alt} sizes="(width >= 1024px) 424px, 92vw" className="lg:sticky lg:top-30" />
+              <WholePhoto name={s.photo} alt={s.alt} sizes="(width >= 1024px) 424px, 92vw" className="md:sticky md:top-30" />
             </div>
             <div className="lg:col-span-7 lg:col-start-6">
               <p className="flex flex-wrap items-center gap-x-4 gap-y-2 font-medium">
@@ -35,7 +35,7 @@ export const ProcessPage = () => (
               </p>
               <h2 className="t-h2 mt-6">{s.title}</h2>
               <p className="t-lead mt-4 text-stone">{s.text}</p>
-              <div className="mt-8 grid gap-8 border-t border-ink/12 pt-8 md:grid-cols-2 md:gap-6">
+              <div className="mt-8 grid gap-8 border-t border-ink/12 pt-8 lg:grid-cols-2 lg:gap-6">
                 <div>
                   <h3 className="font-semibold">You get</h3>
                   <Checklist items={s.youGet} className="mt-4" />

@@ -24,17 +24,19 @@ export function JournalPage() {
         <Feature article={first} />
         <ul className="mt-14 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-12">
           {rest.map((a, i) => (
-            <li key={a.slug} className={`group relative ${i < 3 ? "lg:col-span-4" : "lg:col-span-3"}`}>
+            <li key={a.slug} className={`group relative sm:max-lg:last:odd:col-span-2 sm:max-lg:last:odd:grid sm:max-lg:last:odd:grid-cols-2 sm:max-lg:last:odd:items-center sm:max-lg:last:odd:gap-6 ${i < 3 ? "lg:col-span-4" : "lg:col-span-3"}`}>
               <div className="relative aspect-[4/4.4] overflow-hidden rounded-card">
                 <Photo name={a.photo} alt={a.alt} sizes="(width >= 1024px) 424px, (width >= 640px) 46vw, 92vw" />
               </div>
-              <Meta article={a} />
-              <h2 className="t-h5 mt-2">
-                <Link to={articlePath(a)} className="group-hover:text-umber after:absolute after:inset-0">
-                  {a.title}
-                </Link>
-              </h2>
-              <p className="mt-3 text-stone">{a.lead}</p>
+              <div>
+                <Meta article={a} />
+                <h2 className="t-h5 mt-2">
+                  <Link to={articlePath(a)} className="group-hover:text-umber after:absolute after:inset-0">
+                    {a.title}
+                  </Link>
+                </h2>
+                <p className="mt-3 text-stone">{a.lead}</p>
+              </div>
             </li>
           ))}
         </ul>
